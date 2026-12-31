@@ -1,6 +1,14 @@
 # Trafik Kaşifi
 
-Çocukların gösterdiği trafik levhasını tanıyan bir görüntü sınıflandırma projesi. 25 levhayı tanır; bunların dışındaki levhalar için "diger" sınıfı ("Tanıyamadım") vardır. Veri; Türk levha çizimleri, Alman GTSRB fotoğrafları, internet fotoğrafları ve kendi çektiğim fotoğraflardan oluşur.
+Çocuklar yolda pek çok trafik levhası görür, ama ne anlama geldiklerini çoğu zaman bilmez. **Trafik Kâşifi**, levhaları merak ederek ve eğlenerek öğrenmeleri için geliştirilmiş bir Android uygulamasıdır. Amacı, küçük yaşta trafik bilinci kazanılmasına katkı sağlamaktır.
+
+Çocuk telefonun kamerasını bir levhaya tuttuğunda uygulama levhayı tanır ve ne anlattığını gösterir. Ayrıca öğrenme ve test bölümleri vardır.
+
+- 25 trafik levhasını tanır.
+- Emin olamadığında veya bilmediği bir levha gördüğünde "Tanıyamadım" der ("diger" sınıfı).
+- Levha tanıma internete gerek kalmadan telefonda yapılır.
+
+Görüntü sınıflandırma modeli; Türk levha çizimleri, Alman GTSRB fotoğrafları, internet fotoğrafları ve kendi çektiğim fotoğraflarla eğitilmiştir.
 
 ## Veri seti
 
