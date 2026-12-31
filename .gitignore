@@ -1,0 +1,16 @@
+# Veri setleri
+veri/
+veri_son.zip
+
+# Büyük ve kişisel dosyalar
+*.apk
+*.docx
+DURUM.md
+CLAUDE.md
+afis/
+
+# Flutter'ın geçici dosyaları
+uygulama/build/
+uygulama/.dart_tool/
+uygulama/.idea/
+uygulama/.flutter-plugins-dependencies

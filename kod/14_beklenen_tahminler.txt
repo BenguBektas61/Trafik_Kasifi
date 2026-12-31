@@ -1,0 +1,7 @@
+dosya|sinif|olasilik|karar
+benim_direk15_alt_dosya020_kare12.jpg|11_isikli_isaret|1.0000|11_isikli_isaret
+benim_direk15_ust_dosya020_kare12.jpg|10_okul_gecidi|0.8089|10_okul_gecidi
+benim_direk34_tek_dosya091_kare02.jpg|01_dur|0.9998|01_dur
+gtsrb_00002_00030_00015.png|08_hiz_50|0.9987|08_hiz_50
+gtsrb_00018_00004_00015.png|13_dikkat|1.0000|13_dikkat
+gtsrb_00035_00025_00015.png|18_ileri_mecburi|1.0000|18_ileri_mecburi

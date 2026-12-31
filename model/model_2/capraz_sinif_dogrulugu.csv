@@ -1,0 +1,15 @@
+gercek,resim,esiksiz,esikli
+01_dur,8,1.0,1.0
+02_yol_ver,5,1.0,1.0
+03_girisi_olmayan_yol,7,1.0,1.0
+05_gecmek_yasak,3,0.0,0.0
+06_soldan_gidiniz,5,0.4,0.2
+07_hiz_30,10,0.4,0.3
+09_yaya_gecidi,5,0.6,0.4
+10_okul_gecidi,26,0.7692307692307693,0.6153846153846154
+11_isikli_isaret,12,1.0,1.0
+14_kasisli_yol,9,0.3333333333333333,0.2222222222222222
+22_ada_etrafindan,5,1.0,0.8
+23_park_yasak,5,0.4,0.4
+24_durak,5,1.0,1.0
+diger,44,0.7954545454545454,0.8636363636363636
