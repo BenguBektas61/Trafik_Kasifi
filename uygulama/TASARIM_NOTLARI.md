@@ -43,7 +43,7 @@ Kaynak: `tasarim/Trafik Kaşifi.html` (9 ekran, 390×844). Uygulananlar: ana ekr
 - Büyük yuvarlak köşeler (26–36), düğmelerde alta doğru düz gölge (6 px), alt panel üst köşeleri yuvarlak.
 - Simgeler ve levha çizimleri HTML içinde satır içi SVG.
 
-## Tasarımda düzeltilecekler (DURUM.md)
+## Tasarımda düzeltilecekler
 
 - Durak levhasında otobüs çizili, "D" harfi olmalı.
 - Öğren bölümünde 10 levha var, 25 olacak.
@@ -53,7 +53,7 @@ Kaynak: `tasarim/Trafik Kaşifi.html` (9 ekran, 390×844). Uygulananlar: ana ekr
 
 ## Uygulamadan önce karar verilecekler
 
-- **Kendini Test Et:** tasarımda var, ama DURUM.md "oyunlaştırma yok" diyor. Yapılacak mı?
+- **Kendini Test Et:** tasarımda var, ama proje planında "oyunlaştırma yok" deniyor. Yapılacak mı?
 - **Yazı tipleri:** tasarım dosyasındakiler `woff2`; Flutter `ttf` ister. Baloo 2 ve Nunito'nun `ttf` dosyaları (SIL OFL lisanslı) bir kez indirilecek.
 - **Levha görselleri:** tasarımda 25 levhanın hepsi çizili değil. Eksikler için görsel kaynağı seçilecek.
 - **"Dinle":** internetsiz çalışması için telefonda Türkçe ses paketi kurulu olmalı; paket henüz eklenmedi.

@@ -1,4 +1,4 @@
-# Trafik Kâşifi
+# Trafik Kaşifi
 
 Çocukların gösterdiği trafik levhasını tanıyan bir görüntü sınıflandırma projesi. 25 levhayı tanır; bunların dışındaki levhalar için "diger" sınıfı ("Tanıyamadım") vardır. Veri; Türk levha çizimleri, Alman GTSRB fotoğrafları, internet fotoğrafları ve kendi çektiğim fotoğraflardan oluşur.
 
@@ -18,19 +18,13 @@ Uygulamadaki levha görselleri: Wikimedia Commons, CC BY-SA 4.0 (ayrıntı: `uyg
 ## Klasörler
 
 ```
-Trafik_Kasifi/
-├── README.md               bu dosya
-├── CLAUDE.md               yapay zekâ yardımcısı için proje kuralları
-├── DURUM.md                projenin son durumu
-├── veri_son.zip            eğitime hazır veri seti (Colab'a yüklenir)
-├── tasarim/                uygulama tasarımı
-├── kod/                    veri hazırlama kodları ve eğitim not defteri
-└── veri/
-    ├── 1_ham/              dokunulmaz orijinaller (zip'ler, telefon çekimleri, Wikimedia, elle verilen kararlar)
-    ├── 2_temiz/            kaynak başına hazır resimler
-    ├── 3_son/              egitim / dogrulama / test
-    └── kontrol_gorselleri/ sonuçları gözle kontrol etmek için görseller
+├── kod/         veri hazırlama ve model eğitimi kodları
+├── model/       eğitilmiş modeller ve sonuçlar
+├── uygulama/    Flutter (Android) uygulaması
+└── tasarim/     uygulama tasarımı
 ```
+
+Kodlar, depoya eklenmeyen `veri/` klasörünü kullanır.
 
 ## Kodların çalışma sırası
 
